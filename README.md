@@ -1,6 +1,6 @@
  <h2 align="center">Olá, eu sou o Igor Roberto 👋</h2>
 
-🎓 Desenvolvedor **Full-Stack** e estudante de **Ciência da Computação** na **Universidade de Fortaleza (UNIFOR)**, com interesse em Engenharia de Software, desenvolvimento web e automações. Apaixonado por tecnologia, busco desenvolver soluções eficientes, escaláveis e de qualidade, sempre aberto a aprender novas ferramentas e colaborar em equipe.
+🎓 Desenvolvedor **Full-Stack** e estudante de **Ciência da Computação** na **Universidade de Fortaleza (UNIFOR)**, com interesse em Engenharia de Software, desenvolvimento web e automações. Apaixonado por tecnologia, busco desenvolver soluções eficientes, escaláveis e de qualidade, sempre aberto a aprender novas ferramentas e colaborar em equipe
 
 ---
 
